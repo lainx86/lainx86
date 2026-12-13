@@ -27,6 +27,8 @@
         -->
         <img
           src="jellyfish-16s.gif"
+          height="320"
+          alt="jelly"
         />
       </td>
     </tr>
