@@ -15,13 +15,6 @@
           alt="Wony"
         />
       </td>
-      <td rowspan="2" align="center" valign="middle">
-        <img
-         src="kobeni_border_whitebg.gif"
-          height="450"
-          alt="Kobeni"
-        />
-      </td>
     </tr>
     <tr>
       <td colspan="2" align="center">
