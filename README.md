@@ -17,7 +17,7 @@
       </td>
       <td rowspan="2" align="center" valign="middle">
         <img
-          src="kobeni_border_whitebg.gif"
+         src="kobeni_border_whitebg.gif"
           height="450"
           alt="Kobeni"
         />
@@ -25,10 +25,15 @@
     </tr>
     <tr>
       <td colspan="2" align="center">
+      <!--
         <img
           src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lainx86&theme=tokyonight"
           height="150"
           alt="Top Languages by Commit"
+        />
+        -->
+        <img
+          src="jellyfish-16s.gif"
         />
       </td>
     </tr>
