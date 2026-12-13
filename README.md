@@ -26,7 +26,7 @@
     <tr>
       <td colspan="2" align="center">
         <img
-          <img src="ascii-bloom.gif" height="130" alt="ASCII Bloom">
+          <img src="lotus.gif" height="130" alt="ASCII Bloom">
       </td>
     </tr>
   </table>
